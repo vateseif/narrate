@@ -1,0 +1,7 @@
+.git
+# never copy an OpenAI key into the image
+keys
+# outputs and model of the demo
+out
+out_llm
+models
